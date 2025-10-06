@@ -23,6 +23,10 @@ Registry Keys:        HKLM\System\CurrentControlSet\Services\miradoreclient
                       HKLM\Software\Miradore\OnlineClient
 
 
+DNS Connections:      *.miradore.com
+                      *.miradore.zendesk.com
+
+
 # -- Binary Metadata -- #
 MANUFACTURER:        Miradore Online Client
 SUBJECT:             Miradore Online Client Installer
