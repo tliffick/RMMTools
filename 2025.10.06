@@ -1,0 +1,31 @@
+Miradore | 2025.10.06
+# --------------------------------------------------------- #
+# ------------------------ SOURCE ------------------------- #
+# --------------------------------------------------------- #
+URL:             https://t[.]co/PUK76Okv47
+Redirects to:    https://g[.]tlpoe[.]com/2.html
+.zip:            A68F0E5BEDF05DAE7A99369197B40509 (client.zip)
+                 https://www.virustotal.com/gui/url/b2ed8b41a1737c763f5ba503be9d6bbb452aa2f19f48d2e0a6d8084bc995c106
+
+
+# --------------------------------------------------------- #
+# ------------------------- IOCs -------------------------- #
+# --------------------------------------------------------- #
+Cmd Arguments:        -enroll -enrollmentkey \w{8}-\w{4}-\w{4}-\w{4}-\w{12} -registrationkey Base64EncodedString -site \w{8}-\w{4}-\w{4}-\w{4}-\w{12}
+Installation Path:    C:\Program Files\Miradore\OnlineClient\bin
+Binary File(s):       MiradoreClient.exe
+                      Miradore.Management.dll
+                      Miradore.PatchManagement.dll
+                      MiradoreClient.dll
+
+
+Registry Keys:        HKLM\System\CurrentControlSet\Services\miradoreclient
+                      HKLM\Software\Miradore\OnlineClient
+
+
+# -- Binary Metadata -- #
+MANUFACTURER:        Miradore Online Client
+SUBJECT:             Miradore Online Client Installer
+CERT SERIAL:         07847a4432f790954940a572eda72b45
+CERT THUMBPRINT:     d399c042336d8595e1820b4cc0be5984119e22b7
+CERT SUBJECT:        CN = Miradore Oy
